@@ -19,7 +19,7 @@ Most tactics in this library assume you know which accounts to aim at and how wa
 
 Two questions move an account between groups: *Is the account aware of us?* and *Is the product need known?*
 
-Marketing and sales should define the engagement threshold together: which behaviours an account must show, at account and contact level. It should never come down to a rep saying "I think this account is engaged."
+Marketing and sales should define the engagement threshold together: which behaviours an account must show, at account and contact level. It should never come down to a rep saying "I think this account is engaged." A simple starting point: three or more people in the right roles visiting your site within a month.
 
 ## How to build a score
 
