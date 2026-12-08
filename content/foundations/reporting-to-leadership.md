@@ -1,10 +1,12 @@
 ---
 title: Reporting marketing's impact to leadership
-summary: Set up the data foundation, structure a quarterly business review around what happened, why and what's next, and prepare answers for the questions boards always ask.
+summary: Pick the metric marketing is held to, set up the data foundation, structure a quarterly business review around what happened, why and what's next, and prepare answers for the questions boards always ask.
 order: 3
 sources:
   - title: "A simple guide to reporting on marketing's impact - The Demand Collective"
     url: https://demandcollective.substack.com/p/a-simple-guide-to-reporting-on-marketings
+  - title: "Should marketing be held accountable to revenue? - Paramark"
+    url: https://www.paramark.com/
 ---
 
 Attribution will never be perfect, but that is no excuse for missing the fundamentals. Your job is to track the right things, make sense of them for leadership, and be ready when the CFO asks "can you just double MQLs (marketing-qualified leads) next quarter?" or the CEO asks "how did we beat our pipeline target?". This guide comes from Eric MacColl, former head of enterprise demand generation at Atlassian. For the three ways to judge whether a tactic is working, read [Measuring attribution, influence and incrementality](#foundation-measuring-impact).
@@ -17,6 +19,27 @@ The 80/20 that most reporting depends on:
 - **Lifecycle stages defined and tracked.** Date stamps when contacts and accounts enter each stage, definitions agreed by sales and marketing, and clear service levels for lead follow-up.
 - **Campaign records in the CRM** for each channel and asset, with custom fields for source and UTMs.
 - **Contacts always added to opportunities.** Work with sales operations so every opportunity has at least one primary contact. Without this, marketing's influence on deals is invisible.
+
+## Choose the metric marketing is held to
+
+Should marketing be held to revenue? It depends on how long your buyers take to decide, not on whether you sell to businesses or consumers. A self-serve developer tool where someone pays on day one behaves like a consumer skincare brand. A mortgage lender sells to consumers, but its buyers compare rates for months, which is closer to enterprise software.
+
+Paramark's rule of thumb: hold marketing to the metric furthest down the funnel that still moves within about 30 days of the spend.
+
+| How long buyers take to decide | Hold marketing to |
+| --- | --- |
+| **Days** | New customer revenue, or margin |
+| **Weeks** | Trials, applications or signups |
+| **Months** | Qualified leads, such as pipeline |
+| **Quarters or longer** | Qualified traffic and appointments, such as demos |
+
+If your metric doesn't move within 30 days, step one row down. Then add a couple of supporting metrics, some that move earlier and some later, for a balanced view.
+
+**Why 30 days?** Every week between spend and result lets more noise in. A competitor runs a promotion, or prices change, and that lands in the same number as your marketing. You can no longer tell what caused what. A long delay also slows learning: if results take a quarter to show, you get about four reads a year.
+
+**"But my CFO wants revenue."** Give it to them through the chain. Use your metric to forecast revenue, lifetime value and payback (how long until a customer covers what it cost to win them), then track the forecast against what actually happens. If leads go up and pipeline doesn't, your metric isn't a reliable early signal, so change it. And if that conversion rate swings from month to month, your go-to-market motion probably isn't settled yet.
+
+Revenue still belongs on the marketing scorecard, and in pay plans too. You just may not be able to steer by it week to week.
 
 ## Structure the quarterly business review
 
